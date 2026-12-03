@@ -6,7 +6,7 @@ Java 17 · Spring Boot · Apache Kafka · PostgreSQL · Redis · React · TypeSc
 
 **Backend:** [Java / Spring Boot source](src/main/java/com/cloudscaletrade/) and [Maven configuration](pom.xml). **Frontend:** [React / TypeScript source](frontend/src/). The small Python files under `scripts/` are HTTP test, benchmark, and operator clients; they do not implement or serve the backend.
 
-[Frontend demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site) · [Architecture decisions](docs/DESIGN.md) · [API reference](docs/API.md) · [中文说明](README.zh-CN.md)
+[Frontend demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site) · [Architecture decisions](docs/DESIGN.md) · [API reference](docs/API.md) · [All interface views](#interface-gallery) · [Chinese guide](README.zh-CN.md)
 
 ## Try it
 
@@ -17,6 +17,47 @@ To see the **complete backend in action**, run the Docker stack below. That buil
 All prices and funds are simulated: AAPL $200, MSFT $400, NVDA $150. There is no real-money trading, live market-data feed, or external exchange connection.
 
 ![CloudScaleTrade trading workspace](reports/frontend-demo-desktop.jpg)
+
+## Interface gallery
+
+Screenshots below are captured from the published browser demo. Its trades and fixed quotes are illustrative and saved in the browser; the public site is not connected to the Java/Kafka stack. The local backend-connected application uses the same workspace concepts with authenticated API data.
+
+<details>
+<summary><strong>Overview — account value, cash history, market watch, and recent orders</strong></summary>
+
+![Overview — public paper-trading demo](docs/screenshots/overview.jpg)
+
+</details>
+
+<details>
+<summary><strong>Portfolio — positions, cost basis, available shares, and valuation</strong></summary>
+
+![Portfolio — sample positions](docs/screenshots/portfolio.jpg)
+
+</details>
+
+<details>
+<summary><strong>Orders — buy/sell history and visible lifecycle states</strong></summary>
+
+![Orders — sample lifecycle history](docs/screenshots/orders.jpg)
+
+</details>
+
+<details>
+<summary><strong>Activity — execution history and cash-ledger reconciliation</strong></summary>
+
+![Activity — sample cash ledger and trading history](docs/screenshots/activity.jpg)
+
+</details>
+
+<details>
+<summary><strong>Order review — inspect quantity and estimated cost before submitting</strong></summary>
+
+![Order confirmation — simulated funds](docs/screenshots/order-review.jpg)
+
+</details>
+
+A separate [backend-connected workspace capture](reports/backend-workspace.jpg) and [dated verification reports](reports/verification-2026-12-02.json) document the real local application. Performance reports are scoped experiments, not claims about the public demo or a production exchange.
 
 ## What the project demonstrates
 
@@ -201,3 +242,9 @@ The supplied Compose configuration binds ports to localhost and uses one nonpers
 ## License
 
 [MIT](LICENSE).
+
+## Repository coverage
+
+This repository versions the Java backend, React/TypeScript frontend (including the browser-demo adapter), schema migrations, infrastructure/monitoring configuration, tests, reproducible scripts, and verification reports. Credentials, account databases, Kafka volumes, node_modules, and build outputs are not GitHub backups. The separate Python analytics repository is a different project; it is not the backend linked from this public trading demo.
+
+Related projects: [Forge Agent Runtime](https://github.com/huiyuecs/Forge-Self-Evolving-Agent-Runtime) · [Forge Control Plane](https://github.com/huiyuecs/forge-control-plane)
