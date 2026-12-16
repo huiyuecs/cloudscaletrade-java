@@ -1,0 +1,29 @@
+rule_files:
+  - /etc/prometheus/alerts.yml
+evaluation_interval: 5s
+tests:
+  - interval: 5s
+    input_series:
+      - series: 'trading_consumer_lag{group="order-validation",job="cloudscaletrade",instance="app:8080"}'
+        values: '3+0x12 0+0x6'
+      - series: 'trading_orders_oldest_seconds{job="cloudscaletrade",instance="app:8080"}'
+        values: '0+5x12 0+0x6'
+    alert_rule_test:
+      - eval_time: 15s
+        alertname: ValidationConsumerBacklog
+        exp_alerts: []
+      - eval_time: 30s
+        alertname: ValidationConsumerBacklog
+        exp_alerts:
+          - exp_labels:
+              group: order-validation
+              job: cloudscaletrade
+              instance: app:8080
+              severity: warning
+            exp_annotations:
+              summary: Orders are waiting while validation offsets are behind
+              description: Inspect consumer pause state, order age and correlated logs before restarting dependencies.
+              runbook_url: https://github.com/huiyuecs/cloudscaletrade-java/blob/main/docs/CONSUMER_DRILL.md
+      - eval_time: 70s
+        alertname: ValidationConsumerBacklog
+        exp_alerts: []

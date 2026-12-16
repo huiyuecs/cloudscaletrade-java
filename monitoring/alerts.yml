@@ -1,0 +1,12 @@
+groups:
+  - name: consumer-drill
+    rules:
+      - alert: ValidationConsumerBacklog
+        expr: trading_consumer_lag{group="order-validation"} > 0 and on(job, instance) trading_orders_oldest_seconds > 15
+        for: 10s
+        labels:
+          severity: warning
+        annotations:
+          summary: Orders are waiting while validation offsets are behind
+          description: Inspect consumer pause state, order age and correlated logs before restarting dependencies.
+          runbook_url: https://github.com/huiyuecs/cloudscaletrade-java/blob/main/docs/CONSUMER_DRILL.md
