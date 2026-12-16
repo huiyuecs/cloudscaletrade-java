@@ -8,6 +8,8 @@ Java 17 · Spring Boot · Apache Kafka · PostgreSQL · Redis · React · TypeSc
 
 [Frontend demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site) · [Architecture decisions](docs/DESIGN.md) · [API reference](docs/API.md) · [All interface views](#interface-gallery) · [Interview walkthrough](docs/INTERVIEW.md)
 
+**Temporary real AWS EKS backend:** [Open the live application](https://dg1v9riben04i.cloudfront.net/) · [Open measured Grafana](https://dg1v9riben04i.cloudfront.net/grafana/d/cloudscaletrade?from=now-2h&to=now). A temporary viewer login and an application account are required. On December 16, 2026 the real Kafka/PostgreSQL drill observed lag **3 → 0**, settled all three orders, passed **11/11** reconciliation checks, and fired the Prometheus backlog alert. [Cloud evidence](reports/cloud-consumer-drill.json) · [Cloud runbook](docs/CLOUD_INTERVIEW.md). Automatic cleanup starts December 18 at 04:55 UTC (December 17 at 10:55 PM America/Chicago). The original browser demo remains unchanged.
+
 ## Reliability Lab: consumer pause and recovery
 
 ![Reliability Lab desktop web dashboard — browser simulation](reports/reliability-lab-desktop.jpg)
