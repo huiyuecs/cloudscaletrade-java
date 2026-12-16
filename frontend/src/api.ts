@@ -35,3 +35,5 @@ export type Ledger = { id:number; kind:string; cash_delta:number; balance_after:
 export const money = (v:number) => new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(v);
 export const shortId = (id:string) => id.slice(0,8).toUpperCase();
 export const isCancellable = (status:string) => ['SUBMITTED','VALIDATED'].includes(status);
+
+export const grafanaUrl = import.meta.env.VITE_GRAFANA_URL || "http://localhost:3000/d/cloudscaletrade";

@@ -1,4 +1,6 @@
 FROM node:22-alpine AS web
+ARG VITE_GRAFANA_URL=""
+ENV VITE_GRAFANA_URL=${VITE_GRAFANA_URL}
 WORKDIR /web
 COPY frontend/package*.json ./
 RUN --mount=type=cache,target=/root/.npm npm ci

@@ -102,3 +102,7 @@ docker compose -f compose.yml -f compose.drill.yml --profile app --profile monit
 ```
 
 This stops this Compose project's containers and preserves database volumes. Keep heavy local services stopped outside demonstrations.
+
+## Cloud dashboard URL
+
+Docker accepts the optional build argument `VITE_GRAFANA_URL`. The shared cloud deployment uses `/grafana/d/cloudscaletrade` behind the same authenticated HTTPS viewer endpoint. Without that argument, local builds keep the Compose Grafana address. Do not point a public cloud UI at the viewer computer's localhost.
