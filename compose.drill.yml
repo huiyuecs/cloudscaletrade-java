@@ -1,0 +1,5 @@
+# Opt-in controls for a local, single-app-instance interview drill only.
+services:
+  app:
+    environment:
+      CONSUMER_DRILL_ENABLED: "true"

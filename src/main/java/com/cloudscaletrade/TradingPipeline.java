@@ -30,6 +30,11 @@ public class TradingPipeline {
                 (stage.equals("execution") && o.status().equals("EXECUTED"))) return;
             throw new IllegalStateException("Order is not ready for " + stage);
         }
+        org.springframework.transaction.support.TransactionSynchronizationManager.registerSynchronization(new org.springframework.transaction.support.TransactionSynchronization() {
+            @Override public void afterCommit() {
+                org.slf4j.LoggerFactory.getLogger(TradingPipeline.class).info("order_processed stage={} order_id={} event_id={}",stage,e.orderId(),e.eventId());
+            }
+        });
         switch(stage) {
             case "validation" -> validate(o,accounts.get(0));
             case "execution" -> execute(o);

@@ -1,4 +1,8 @@
 spring:
+  task:
+    scheduling:
+      pool:
+        size: 4
   application:
     name: cloudscaletrade
   datasource:
@@ -43,6 +47,7 @@ management:
       probes:
         enabled: true
 app:
+  consumer-drill-enabled: ${CONSUMER_DRILL_ENABLED:false}
   workers-enabled: ${WORKERS_ENABLED:true}
   relay-delay-ms: 300
   jwt-secret: ${JWT_SECRET:}

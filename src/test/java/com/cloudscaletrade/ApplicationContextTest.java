@@ -11,6 +11,7 @@ class ApplicationContextTest {
     @Test void defaultAndDltFactoriesBothExist() {
         assertThat(context.getBean("kafkaListenerContainerFactory")).isInstanceOf(ConcurrentKafkaListenerContainerFactory.class);
         assertThat(context.getBean("dltFactory")).isInstanceOf(ConcurrentKafkaListenerContainerFactory.class);
+        assertThat(context.containsBean("consumerDrillController")).isFalse();
         assertThat(context.containsBean("orderConsumers")).isFalse();
         assertThat(context.containsBean("outboxRelay")).isFalse();
     }

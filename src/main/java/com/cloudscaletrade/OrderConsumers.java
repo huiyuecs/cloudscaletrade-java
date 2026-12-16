@@ -12,7 +12,7 @@ public class OrderConsumers {
     private final TradingPipeline pipeline;
     private final JdbcTemplate db;
     public OrderConsumers(TradingPipeline pipeline, JdbcTemplate db,EventStore events,OrderLifecycle lifecycle) { this.pipeline=pipeline; this.db=db;this.events=events;this.lifecycle=lifecycle; }
-    @KafkaListener(topics="orders.submitted",groupId="order-validation",concurrency="3")
+    @KafkaListener(id="order-validation",idIsGroup=false,topics="orders.submitted",groupId="order-validation",concurrency="3")
     public void validate(ConsumerRecord<String,String> r) { pipeline.process("validation",r.value(),r.key()); }
     @KafkaListener(topics="orders.validated",groupId="order-execution",concurrency="3")
     public void execute(ConsumerRecord<String,String> r) { pipeline.process("execution",r.value(),r.key()); }
