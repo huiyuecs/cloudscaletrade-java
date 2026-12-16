@@ -6,7 +6,17 @@ Java 17 · Spring Boot · Apache Kafka · PostgreSQL · Redis · React · TypeSc
 
 **Backend:** [Java / Spring Boot source](src/main/java/com/cloudscaletrade/) and [Maven configuration](pom.xml). **Frontend:** [React / TypeScript source](frontend/src/). The small Python files under `scripts/` are HTTP test, benchmark, and operator clients; they do not implement or serve the backend.
 
-[Frontend demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site) · [Architecture decisions](docs/DESIGN.md) · [API reference](docs/API.md) · [All interface views](#interface-gallery) · [Chinese guide](README.zh-CN.md)
+[Frontend demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site) · [Architecture decisions](docs/DESIGN.md) · [API reference](docs/API.md) · [All interface views](#interface-gallery) · [Interview walkthrough](docs/INTERVIEW.md)
+
+## Reliability Lab: consumer pause and recovery
+
+![Reliability Lab browser simulation](reports/reliability-lab.jpg)
+
+[Open the public demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site/#reliability) and select **Reliability lab** to try the clearly labeled browser simulation. For the real Kafka/PostgreSQL workflow, follow the [consumer drill runbook](docs/CONSUMER_DRILL.md).
+
+Pause validation while the HTTP API keeps accepting orders, inspect committed-offset lag and correlated logs, resume consumption, then reconcile trades, cash ledger, balances, positions and reservations. The control API is opt-in, ADMIN-only and CSRF-protected. Grafana includes measured backlog, order age, pause state, settlement and HTTP metrics, with a tested Prometheus backlog alert.
+
+[Real integration evidence](reports/consumer-drill-verification.json) · [Automated HTTP drill evidence](reports/consumer-drill-http.json)
 
 ## Try it
 

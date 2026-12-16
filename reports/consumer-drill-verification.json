@@ -1,0 +1,69 @@
+{
+  "environment" : "Local Docker Kafka 4.0.2 + PostgreSQL 17, Spring Boot random-port HTTP integration test",
+  "recordedAt" : "2026-12-16T08:00:04.321482Z",
+  "productionIncident" : false,
+  "paused" : {
+    "group" : "order-validation",
+    "running" : true,
+    "pauseRequested" : true,
+    "paused" : true,
+    "lag" : 3,
+    "lagAvailable" : true,
+    "lagSampledAt" : 1797408007171,
+    "pendingOrders" : 4,
+    "oldestPendingSeconds" : 20.054094,
+    "audit" : [ {
+      "id" : 1,
+      "actor_id" : "1eba20e4-b602-4ee2-9f74-a0f032e46fd5",
+      "action" : "PAUSE",
+      "reason" : "Controlled consumer backlog drill",
+      "created_at" : 1797408004322
+    } ]
+  },
+  "orderIds" : [ "68912c2f-c9cc-426d-85eb-f0f3c8978fb5", "52092f62-3c12-4137-807f-8527b84738e5", "53480c34-b6cc-4888-b60d-ab373db6f239" ],
+  "recovered" : {
+    "group" : "order-validation",
+    "running" : true,
+    "pauseRequested" : false,
+    "paused" : false,
+    "lag" : 0,
+    "lagAvailable" : true,
+    "lagSampledAt" : 1797408010189,
+    "pendingOrders" : 1,
+    "oldestPendingSeconds" : 23.094615,
+    "audit" : [ {
+      "id" : 2,
+      "actor_id" : "1eba20e4-b602-4ee2-9f74-a0f032e46fd5",
+      "action" : "RESUME",
+      "reason" : "Backlog diagnosed; restore validation",
+      "created_at" : 1797408007298
+    }, {
+      "id" : 1,
+      "actor_id" : "1eba20e4-b602-4ee2-9f74-a0f032e46fd5",
+      "action" : "PAUSE",
+      "reason" : "Controlled consumer backlog drill",
+      "created_at" : 1797408004322
+    } ]
+  },
+  "consistency" : {
+    "checks" : {
+      "allOrdersSettled" : true,
+      "oneTradePerSettledOrder" : true,
+      "oneLedgerEntryPerSettledOrder" : true,
+      "noUnexpectedTrades" : true,
+      "noUnexpectedLedgerEntries" : true,
+      "cashMatchesLedger" : true,
+      "noReservedCash" : true,
+      "noReservedShares" : true,
+      "positionsMatchLedger" : true,
+      "tradeValuesMatchOrders" : true,
+      "ledgerValuesMatchTrades" : true
+    },
+    "cash" : 400.0000,
+    "orders" : 3,
+    "accountId" : "98abf578-adc2-46f4-9c3a-511724e88d1b",
+    "passed" : true,
+    "ledgerCash" : 400.0000
+  },
+  "authorizationAndCsrf" : "TRADER denied; missing CSRF denied; invalid reason denied"
+}

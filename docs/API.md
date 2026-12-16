@@ -32,3 +32,12 @@ Require role ADMIN in the JWT. Role grants are explicit local operator actions; 
 ## Operations
 
 GET `/actuator/health` is public. GET `/actuator/prometheus` provides aggregate local monitoring metrics. Other actuator endpoints require ADMIN. Resource ports are localhost-only in the supplied Compose configuration.
+
+
+## Opt-in consumer drill (local ADMIN only)
+
+Enable with `CONSUMER_DRILL_ENABLED=true` in a single local app instance. All endpoints require an ADMIN session. POST additionally requires CSRF. Disabled by default; see [the runbook](CONSUMER_DRILL.md).
+
+- `GET /api/admin/consumer-drill`: running state, requested/acknowledged pause, measured committed-offset lag, service-wide pending orders/age and latest 30 persisted control intents. Unavailable lag is null; `lagSampledAt` is epoch milliseconds.
+- `POST /api/admin/consumer-drill`: JSON `{ "action": "PAUSE", "reason": "Controlled local backlog drill" }`; action is PAUSE or RESUME, reason is 5–500 characters. Returns current status; pause acknowledgement is asynchronous. Invalid input returns 400; unavailable/not-running listeners return 503/409.
+- `GET /api/admin/consumer-drill/accounts/{account}/verify`: strict post-settlement consistency snapshot with named checks, order count, cash, ledger cash and an overall passed flag. Unknown accounts return 404. This ADMIN endpoint can inspect the specified account; it is not a general trader endpoint.

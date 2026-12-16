@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "environment": "Local macOS; real disposable Docker Kafka 4.0.2 and PostgreSQL 17; Spring Boot HTTP integration tests",
+  "java_tests": {
+    "run": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "frontend_tests": {
+    "run": 7,
+    "passed": 7
+  },
+  "production_build": "PASS",
+  "browser_demo_build": "PASS",
+  "prometheus_config_check": "PASS",
+  "prometheus_alert_firing_and_clear_unit_test": "PASS",
+  "http_drill": "PASS: dedicated account, 3 orders, 35-second hold, actual Kafka backlog, resumed settlement, idempotency and 11 financial checks",
+  "browser_qa": "Pause, queue, failed pending verification, resume and successful recovered verification; no horizontal overflow at 651 CSS pixels",
+  "dependency_audit": "High-severity gate passed; 1 low and 1 moderate advisory remain in existing development dependencies",
+  "public_demo": "Browser simulation; no connection to real Kafka or local controls",
+  "evidence": [
+    "consumer-drill-verification.json",
+    "consumer-drill-http.json",
+    "consumer-drill-logs.txt"
+  ]
+}

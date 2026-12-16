@@ -1,0 +1,323 @@
+{
+  "environment": "local HTTP API with real Kafka/PostgreSQL",
+  "samples": [
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 26.102374,
+      "lagSampledAt": 1797408013212
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 27.114546,
+      "lagSampledAt": 1797408013212
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 28.128594,
+      "lagSampledAt": 1797408013212
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 29.144475,
+      "lagSampledAt": 1797408016234
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 30.157461,
+      "lagSampledAt": 1797408016234
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 31.172185,
+      "lagSampledAt": 1797408016234
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 32.185854,
+      "lagSampledAt": 1797408019250
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 33.204371,
+      "lagSampledAt": 1797408019250
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 34.221276,
+      "lagSampledAt": 1797408019250
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 35.231483,
+      "lagSampledAt": 1797408022262
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 36.246384,
+      "lagSampledAt": 1797408022262
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 37.265104,
+      "lagSampledAt": 1797408022262
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 38.274311,
+      "lagSampledAt": 1797408025285
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 39.28989,
+      "lagSampledAt": 1797408025285
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 40.302495,
+      "lagSampledAt": 1797408025285
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 41.316057,
+      "lagSampledAt": 1797408028305
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 42.326736,
+      "lagSampledAt": 1797408028305
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 43.33752,
+      "lagSampledAt": 1797408028305
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 44.350545,
+      "lagSampledAt": 1797408031313
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 45.36073,
+      "lagSampledAt": 1797408031313
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 46.374586,
+      "lagSampledAt": 1797408031313
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 47.389072,
+      "lagSampledAt": 1797408034327
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 48.404268,
+      "lagSampledAt": 1797408034327
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 49.417852,
+      "lagSampledAt": 1797408034327
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 50.431742,
+      "lagSampledAt": 1797408037337
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 51.446552,
+      "lagSampledAt": 1797408037337
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 52.459965,
+      "lagSampledAt": 1797408037337
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 53.472651,
+      "lagSampledAt": 1797408040350
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 54.484578,
+      "lagSampledAt": 1797408040350
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 55.496465,
+      "lagSampledAt": 1797408040350
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 56.509686,
+      "lagSampledAt": 1797408043365
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 57.536787,
+      "lagSampledAt": 1797408043365
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 58.558988,
+      "lagSampledAt": 1797408043365
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 59.568804,
+      "lagSampledAt": 1797408046391
+    },
+    {
+      "paused": true,
+      "lag": 3,
+      "pendingOrders": 4,
+      "oldestPendingSeconds": 60.582914,
+      "lagSampledAt": 1797408046391
+    }
+  ],
+  "recovered": {
+    "group": "order-validation",
+    "running": true,
+    "pauseRequested": false,
+    "paused": false,
+    "lag": 0,
+    "lagAvailable": true,
+    "lagSampledAt": 1797408049401,
+    "pendingOrders": 1,
+    "oldestPendingSeconds": 62.682276,
+    "audit": [
+      {
+        "id": 5,
+        "actor_id": "10e6157b-2410-4b17-9d55-bd84238bf98a",
+        "action": "RESUME",
+        "reason": "Finally restore consumer after scripted drill",
+        "created_at": "2026-12-16T08:00:48.830+00:00"
+      },
+      {
+        "id": 4,
+        "actor_id": "10e6157b-2410-4b17-9d55-bd84238bf98a",
+        "action": "PAUSE",
+        "reason": "Bounded scripted consumer backlog drill",
+        "created_at": "2026-12-16T08:00:11.252+00:00"
+      },
+      {
+        "id": 3,
+        "actor_id": "1eba20e4-b602-4ee2-9f74-a0f032e46fd5",
+        "action": "RESUME",
+        "reason": "Always restore consumer after integration test",
+        "created_at": "2026-12-16T08:00:10.330+00:00"
+      },
+      {
+        "id": 2,
+        "actor_id": "1eba20e4-b602-4ee2-9f74-a0f032e46fd5",
+        "action": "RESUME",
+        "reason": "Backlog diagnosed; restore validation",
+        "created_at": "2026-12-16T08:00:07.298+00:00"
+      },
+      {
+        "id": 1,
+        "actor_id": "1eba20e4-b602-4ee2-9f74-a0f032e46fd5",
+        "action": "PAUSE",
+        "reason": "Controlled consumer backlog drill",
+        "created_at": "2026-12-16T08:00:04.322+00:00"
+      }
+    ]
+  },
+  "consistency": {
+    "checks": {
+      "allOrdersSettled": true,
+      "oneTradePerSettledOrder": true,
+      "oneLedgerEntryPerSettledOrder": true,
+      "noUnexpectedTrades": true,
+      "noUnexpectedLedgerEntries": true,
+      "cashMatchesLedger": true,
+      "noReservedCash": true,
+      "noReservedShares": true,
+      "positionsMatchLedger": true,
+      "tradeValuesMatchOrders": true,
+      "ledgerValuesMatchTrades": true
+    },
+    "cash": 99400.0,
+    "orders": 3,
+    "accountId": "3dbac5be-e90c-4c48-a677-724e30e743c0",
+    "passed": true,
+    "ledgerCash": 99400.0
+  },
+  "orderIds": [
+    "3c29dda5-60b2-4268-a4cc-c862d447310e",
+    "b3da3c4f-effe-45f1-8d2e-cc65e70ba7b6",
+    "a3485f05-740c-4d91-9854-4cae4af4b276"
+  ]
+}
