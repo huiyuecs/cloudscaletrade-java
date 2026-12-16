@@ -16,12 +16,17 @@
   "prometheus_config_check": "PASS",
   "prometheus_alert_firing_and_clear_unit_test": "PASS",
   "http_drill": "PASS: dedicated account, 3 orders, 35-second hold, actual Kafka backlog, resumed settlement, idempotency and 11 financial checks",
-  "browser_qa": "Pause, queue, failed pending verification, resume and successful recovered verification; no horizontal overflow at 651 CSS pixels",
+  "browser_qa": "Pause, queue, failed pending verification, resume and successful recovered verification; no horizontal overflow at 651 CSS pixels; desktop layout verified at 1440 x 1100 with no horizontal overflow",
   "dependency_audit": "High-severity gate passed; 1 low and 1 moderate advisory remain in existing development dependencies",
   "public_demo": "Browser simulation; no connection to real Kafka or local controls",
   "evidence": [
     "consumer-drill-verification.json",
     "consumer-drill-http.json",
     "consumer-drill-logs.txt"
-  ]
+  ],
+  "github_actions": {
+    "status": "success",
+    "url": "https://github.com/huiyuecs/cloudscaletrade-java/actions/runs/49751057778",
+    "head": "c7804cb718851bd2c4460a62fb74288a57ec1210"
+  }
 }

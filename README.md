@@ -10,7 +10,7 @@ Java 17 · Spring Boot · Apache Kafka · PostgreSQL · Redis · React · TypeSc
 
 ## Reliability Lab: consumer pause and recovery
 
-![Reliability Lab browser simulation](reports/reliability-lab.jpg)
+![Reliability Lab desktop web dashboard — browser simulation](reports/reliability-lab-desktop.jpg)
 
 [Open the public demo](https://cloudscaletrade-elena-demo.goforreal-1179.chatgpt.site/#reliability) and select **Reliability lab** to try the clearly labeled browser simulation. For the real Kafka/PostgreSQL workflow, follow the [consumer drill runbook](docs/CONSUMER_DRILL.md).
 
